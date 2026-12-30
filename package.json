@@ -1,0 +1,13 @@
+{
+  "name": "email-validation-obsidian",
+  "version": "1.0.3",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --external:obsidian --format=cjs --target=es2022 --charset=utf8 --outfile=main.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

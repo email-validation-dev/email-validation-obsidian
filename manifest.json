@@ -1,0 +1,10 @@
+{
+  "id": "email-validation-org",
+  "name": "Email Validation",
+  "version": "1.0.3",
+  "minAppVersion": "1.11.4",
+  "description": "Checks the email addresses in the properties of the notes you select, with your email-validation.org account. Uses credits, and shows the cost first.",
+  "author": "Email Validation LLC",
+  "authorUrl": "https://email-validation.org/",
+  "isDesktopOnly": false
+}
